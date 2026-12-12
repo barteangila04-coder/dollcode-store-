@@ -1,0 +1,13 @@
+{
+  "name": "dollcode-store",
+  "version": "1.0.0",
+  "description": "DOLLCODE Y2K-inspired shopping demo with an Express API and COBOL checkout engine",
+  "main": "server.js",
+  "scripts": {
+    "start": "node server.js",
+    "dev": "node --watch server.js"
+  },
+  "dependencies": {
+    "express": "^4.21.2"
+  }
+}

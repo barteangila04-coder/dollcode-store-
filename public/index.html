@@ -1,0 +1,75 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#ff4fa3">
+  <title>DOLLCODE — Main Character Energy</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700;800&family=Space+Grotesk:wght@500;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="/style.css">
+</head>
+<body>
+  <div class="announcement">✦ THE DOLL ERA STARTS HERE — FREE SHIPPING ON DEMO ORDERS OVER ₱1,500 ✦</div>
+  <header class="site-header">
+    <a class="logo" href="#" aria-label="DOLLCODE home">DOLL<span>CODE</span><i>®</i></a>
+    <nav><a href="#shop">SHOP ALL</a><a href="#shop" data-nav-category="Clothing">CLOTHING</a><a href="#shop" data-nav-category="Accessories">ACCESSORIES</a><a href="#shop" data-nav-category="Beauty">BEAUTY</a></nav>
+    <button class="cart-button" id="open-cart">BAG <span id="cart-count">0</span> ♡</button>
+  </header>
+
+  <main>
+    <section class="hero">
+      <div class="hero-copy">
+        <p class="eyebrow">YOUR ONLINE DOLL STORE ✧ EST. 2026</p>
+        <h1>DRESSED TO BE<br><em>THE MAIN</em><br>CHARACTER.</h1>
+        <p class="hero-description">Cute fits, pretty things, and everything your doll era needs. Your next obsession is just one click away.</p>
+        <a class="primary-button" href="#shop">SHOP THE DROP <span>↗</span></a>
+        <div class="hero-note">♡ made for the girls who do it their way</div>
+      </div>
+      <div class="hero-art" aria-label="Pink fashion illustration">
+        <div class="sparkle s1">✦</div><div class="sparkle s2">✧</div>
+        <div class="sticker">DOLL<br>ENERGY</div>
+        <div class="fashion-card">
+          <div class="fashion-bow">🎀</div>
+          <div class="fashion-face">♡</div>
+          <div class="fashion-caption">IT'S A<br>DOLL THING.</div>
+        </div>
+        <div class="chrome-orbit"></div>
+      </div>
+    </section>
+
+    <section class="ticker"><div>MAIN CHARACTER ENERGY ✦ CUTE FINDS ONLY ✦ SHOP YOUR HEART OUT ✦ MAIN CHARACTER ENERGY ✦ CUTE FINDS ONLY ✦</div></section>
+
+    <section class="shop-section" id="shop">
+      <div class="section-heading">
+        <div><p class="eyebrow">THE GOOD STUFF</p><h2>THE DOLL <em>DROP.</em></h2></div>
+        <p>Little things. Big slay.</p>
+      </div>
+      <div class="filters" id="filters">
+        <button class="filter active" data-category="All">ALL ITEMS</button>
+        <button class="filter" data-category="Clothing">CLOTHING</button>
+        <button class="filter" data-category="Accessories">ACCESSORIES</button>
+        <button class="filter" data-category="Beauty">BEAUTY</button>
+      </div>
+      <div class="product-grid" id="product-grid"><p class="loading">Loading the doll drop...</p></div>
+    </section>
+
+    <section class="quote-banner"><span>♡</span><p>YOU'RE NOT EXTRA.<br><em>YOU'RE THE WHOLE LOOK.</em></p><span>♡</span></section>
+  </main>
+
+  <footer><a class="logo" href="#">DOLL<span>CODE</span><i>®</i></a><p>Dressed to be the main character.</p><small>© 2026 DOLLCODE. SCHOOL PROJECT DEMO — NO REAL PAYMENTS.</small></footer>
+
+  <div class="overlay" id="overlay"></div>
+  <aside class="cart-drawer" id="cart-drawer" aria-label="Shopping bag">
+    <div class="drawer-heading"><div><p class="eyebrow">YOUR PICKS</p><h2>MY BAG <span>♡</span></h2></div><button class="close-button" id="close-cart" aria-label="Close bag">×</button></div>
+    <div id="cart-items" class="cart-items"><p class="empty-cart">Your bag is waiting for something cute. 🎀</p></div>
+    <div class="cart-footer"><div class="subtotal"><span>SUBTOTAL</span><strong id="cart-subtotal">₱0.00</strong></div><button class="checkout-button" id="checkout">CHECK OUT ♡</button><p class="demo-note">Demo checkout — no real payment is collected.</p></div>
+  </aside>
+
+  <div class="modal" id="receipt-modal" role="dialog" aria-modal="true" aria-labelledby="receipt-title">
+    <div class="receipt-card"><button class="close-button receipt-close" id="close-receipt" aria-label="Close receipt">×</button><div class="receipt-bow">🎀</div><p class="eyebrow">ORDER CONFIRMED</p><h2 id="receipt-title">YOU DID THAT!</h2><p id="receipt-message">Your doll drop is secured.</p><div id="receipt-details"></div><button class="primary-button" id="continue-shopping">KEEP SHOPPING ↗</button></div>
+  </div>
+  <script src="/app.js"></script>
+</body>
+</html>
